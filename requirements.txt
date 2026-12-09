@@ -1,8 +1,19 @@
+# Python 3.13 recommended (see README)
+
+# Core: needed by EDA_new.ipynb and Modeling_new.ipynb
 pandas
 numpy
+scipy
 scikit-learn
+joblib
 matplotlib
 seaborn
-ydata-profiling
-setuptools<81
-jupyter
+holidays
+
+# Notebooks
+jupyterlab
+ipykernel
+
+# Optional: only to regenerate the data profiles in reports/
+# ydata-profiling
+# setuptools<81
